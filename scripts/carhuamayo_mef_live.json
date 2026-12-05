@@ -6,11 +6,11 @@
   "totales": {
     "pia": 5865907.0,
     "pim": 10585660.0,
-    "certificacion": 9650309.0,
-    "compromisoAnual": 8720814.0,
-    "atencionCompromiso": 8254774.0,
+    "certificacion": 9655142.0,
+    "compromisoAnual": 8729134.0,
+    "atencionCompromiso": 8258480.0,
     "devengado": 8186653.0,
-    "girado": 8168596.0,
+    "girado": 8177526.0,
     "avancePorcentaje": 77.3
   },
   "rubros": [
@@ -35,11 +35,11 @@
       "fuenteFinanciamiento": "Recursos Determinados",
       "pia": 1558449.0,
       "pim": 2098021.0,
-      "certificacion": 1713330.0,
-      "compromisoAnual": 1587773.0,
-      "atencionCompromiso": 1484073.0,
+      "certificacion": 1718163.0,
+      "compromisoAnual": 1596092.0,
+      "atencionCompromiso": 1487779.0,
       "devengado": 1455957.0,
-      "girado": 1441786.0,
+      "girado": 1447916.0,
       "avancePorcentaje": 69.4
     },
     {
@@ -53,7 +53,7 @@
       "compromisoAnual": 261597.0,
       "atencionCompromiso": 260297.0,
       "devengado": 259197.0,
-      "girado": 257590.0,
+      "girado": 258890.0,
       "avancePorcentaje": 85.6
     },
     {
@@ -67,7 +67,7 @@
       "compromisoAnual": 420133.0,
       "atencionCompromiso": 413173.0,
       "devengado": 401478.0,
-      "girado": 399599.0,
+      "girado": 401099.0,
       "avancePorcentaje": 88.0
     },
     {
@@ -96,7 +96,7 @@
       "certificacion": 1155427.0,
       "compromisoAnual": 1053331.0,
       "devengado": 950877.0,
-      "girado": 939078.0,
+      "girado": 942978.0,
       "avancePorcentaje": 79.4
     },
     {
@@ -119,10 +119,10 @@
       "categoria": "Gasto Corriente",
       "pia": 600844.0,
       "pim": 1136093.0,
-      "certificacion": 1039577.0,
-      "compromisoAnual": 975275.0,
+      "certificacion": 1044411.0,
+      "compromisoAnual": 983595.0,
       "devengado": 939664.0,
-      "girado": 933713.0,
+      "girado": 938743.0,
       "avancePorcentaje": 82.7
     },
     {
@@ -234,12 +234,12 @@
     },
     {
       "mes": "Dic",
-      "programado": 648273.0,
-      "ejecutado": 33060.0,
-      "acumulado": 8254773.0
+      "programado": 653107.0,
+      "ejecutado": 36766.0,
+      "acumulado": 8258479.0
     }
   ],
-  "fechaActualizacion": "4 de diciembre de 2026 - 9:15 PM",
-  "fechaCorte": "4 de diciembre de 2026",
-  "ultimaActualizacion": "Sincronizado en vivo con MEF Consulta Amigable (4 de diciembre de 2026 - 9:15 PM)"
+  "fechaActualizacion": "5 de diciembre de 2026 - 8:58 PM",
+  "fechaCorte": "5 de diciembre de 2026",
+  "ultimaActualizacion": "Sincronizado en vivo con MEF Consulta Amigable (5 de diciembre de 2026 - 8:58 PM)"
 }
