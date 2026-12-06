@@ -7,7 +7,7 @@
     "pia": 5865907.0,
     "pim": 10585660.0,
     "certificacion": 9655142.0,
-    "compromisoAnual": 8729134.0,
+    "compromisoAnual": 8724300.0,
     "atencionCompromiso": 8258480.0,
     "devengado": 8186653.0,
     "girado": 8177526.0,
@@ -36,7 +36,7 @@
       "pia": 1558449.0,
       "pim": 2098021.0,
       "certificacion": 1718163.0,
-      "compromisoAnual": 1596092.0,
+      "compromisoAnual": 1591259.0,
       "atencionCompromiso": 1487779.0,
       "devengado": 1455957.0,
       "girado": 1447916.0,
@@ -120,7 +120,7 @@
       "pia": 600844.0,
       "pim": 1136093.0,
       "certificacion": 1044411.0,
-      "compromisoAnual": 983595.0,
+      "compromisoAnual": 978761.0,
       "devengado": 939664.0,
       "girado": 938743.0,
       "avancePorcentaje": 82.7
@@ -239,7 +239,7 @@
       "acumulado": 8258479.0
     }
   ],
-  "fechaActualizacion": "5 de diciembre de 2026 - 8:58 PM",
-  "fechaCorte": "5 de diciembre de 2026",
-  "ultimaActualizacion": "Sincronizado en vivo con MEF Consulta Amigable (5 de diciembre de 2026 - 8:58 PM)"
+  "fechaActualizacion": "6 de diciembre de 2026 - 8:59 PM",
+  "fechaCorte": "6 de diciembre de 2026",
+  "ultimaActualizacion": "Sincronizado en vivo con MEF Consulta Amigable (6 de diciembre de 2026 - 8:59 PM)"
 }
