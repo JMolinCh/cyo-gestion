@@ -6,12 +6,12 @@
   "totales": {
     "pia": 5865907.0,
     "pim": 10585660.0,
-    "certificacion": 9872027.0,
-    "compromisoAnual": 8724300.0,
-    "atencionCompromiso": 8258529.0,
-    "devengado": 8205558.0,
-    "girado": 8177526.0,
-    "avancePorcentaje": 77.5
+    "certificacion": 9873515.0,
+    "compromisoAnual": 9376385.0,
+    "atencionCompromiso": 9082369.0,
+    "devengado": 8242837.0,
+    "girado": 8218011.0,
+    "avancePorcentaje": 77.9
   },
   "rubros": [
     {
@@ -25,7 +25,7 @@
       "compromisoAnual": 4851378.0,
       "atencionCompromiso": 4733405.0,
       "devengado": 4733405.0,
-      "girado": 4725795.0,
+      "girado": 4733005.0,
       "avancePorcentaje": 93.4
     },
     {
@@ -35,12 +35,12 @@
       "fuenteFinanciamiento": "Recursos Determinados",
       "pia": 1558449.0,
       "pim": 2098021.0,
-      "certificacion": 1718163.0,
-      "compromisoAnual": 1591259.0,
-      "atencionCompromiso": 1487828.0,
-      "devengado": 1455957.0,
-      "girado": 1447916.0,
-      "avancePorcentaje": 69.4
+      "certificacion": 1719651.0,
+      "compromisoAnual": 1598776.0,
+      "atencionCompromiso": 1495395.0,
+      "devengado": 1463695.0,
+      "girado": 1452750.0,
+      "avancePorcentaje": 69.8
     },
     {
       "id": "rubro-08",
@@ -50,11 +50,11 @@
       "pia": 70000.0,
       "pim": 302741.0,
       "certificacion": 290638.0,
-      "compromisoAnual": 261597.0,
-      "atencionCompromiso": 260297.0,
-      "devengado": 259197.0,
-      "girado": 258890.0,
-      "avancePorcentaje": 85.6
+      "compromisoAnual": 290038.0,
+      "atencionCompromiso": 288738.0,
+      "devengado": 288738.0,
+      "girado": 287331.0,
+      "avancePorcentaje": 95.4
     },
     {
       "id": "rubro-09",
@@ -65,7 +65,7 @@
       "pim": 456373.0,
       "certificacion": 431933.0,
       "compromisoAnual": 420133.0,
-      "atencionCompromiso": 413173.0,
+      "atencionCompromiso": 415673.0,
       "devengado": 413173.0,
       "girado": 401099.0,
       "avancePorcentaje": 90.5
@@ -78,8 +78,8 @@
       "pia": 374972.0,
       "pim": 2659218.0,
       "certificacion": 2363031.0,
-      "compromisoAnual": 1599934.0,
-      "atencionCompromiso": 1363826.0,
+      "compromisoAnual": 2216060.0,
+      "atencionCompromiso": 2149159.0,
       "devengado": 1343826.0,
       "girado": 1343826.0,
       "avancePorcentaje": 50.5
@@ -93,7 +93,7 @@
       "categoria": "Gasto Corriente",
       "pia": 1054605.0,
       "pim": 1197845.0,
-      "certificacion": 1155427.0,
+      "certificacion": 1156915.0,
       "compromisoAnual": 1053331.0,
       "devengado": 950877.0,
       "girado": 942978.0,
@@ -120,10 +120,10 @@
       "pia": 600844.0,
       "pim": 1136093.0,
       "certificacion": 1044411.0,
-      "compromisoAnual": 978761.0,
-      "devengado": 951359.0,
-      "girado": 938743.0,
-      "avancePorcentaje": 83.7
+      "compromisoAnual": 1014720.0,
+      "devengado": 988638.0,
+      "girado": 972018.0,
+      "avancePorcentaje": 87.0
     },
     {
       "codigo": "2.4",
@@ -159,9 +159,9 @@
       "pia": 3977602.0,
       "pim": 8017842.0,
       "certificacion": 7455504.0,
-      "compromisoAnual": 6475522.0,
+      "compromisoAnual": 7091648.0,
       "devengado": 6095442.0,
-      "girado": 6088232.0,
+      "girado": 6095442.0,
       "avancePorcentaje": 76.0
     }
   ],
@@ -229,17 +229,17 @@
     {
       "mes": "Nov",
       "programado": 55230.0,
-      "ejecutado": 238218.0,
-      "acumulado": 8221762.0
+      "ejecutado": 238267.0,
+      "acumulado": 8221811.0
     },
     {
       "mes": "Dic",
-      "programado": 869992.0,
-      "ejecutado": 36766.0,
-      "acumulado": 8258528.0
+      "programado": 871480.0,
+      "ejecutado": 860557.0,
+      "acumulado": 9082368.0
     }
   ],
-  "fechaActualizacion": "11 de diciembre de 2026 - 6:15 AM",
-  "fechaCorte": "11 de diciembre de 2026",
-  "ultimaActualizacion": "Sincronizado en vivo con MEF Consulta Amigable (11 de diciembre de 2026 - 6:15 AM)"
+  "fechaActualizacion": "12 de diciembre de 2026 - 6:13 AM",
+  "fechaCorte": "12 de diciembre de 2026",
+  "ultimaActualizacion": "Sincronizado en vivo con MEF Consulta Amigable (12 de diciembre de 2026 - 6:13 AM)"
 }
