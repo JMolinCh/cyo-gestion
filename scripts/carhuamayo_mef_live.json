@@ -7,11 +7,11 @@
     "pia": 5865907.0,
     "pim": 10585660.0,
     "certificacion": 9919802.0,
-    "compromisoAnual": 9732733.0,
-    "atencionCompromiso": 9379244.0,
-    "devengado": 9330403.0,
-    "girado": 9267584.0,
-    "avancePorcentaje": 88.1
+    "compromisoAnual": 9767808.0,
+    "atencionCompromiso": 9396965.0,
+    "devengado": 9342966.0,
+    "girado": 9340540.0,
+    "avancePorcentaje": 88.3
   },
   "rubros": [
     {
@@ -25,7 +25,7 @@
       "compromisoAnual": 5050087.0,
       "atencionCompromiso": 4879911.0,
       "devengado": 4879911.0,
-      "girado": 4879511.0,
+      "girado": 4893656.0,
       "avancePorcentaje": 96.3
     },
     {
@@ -36,11 +36,11 @@
       "pia": 1558449.0,
       "pim": 2098021.0,
       "certificacion": 1729007.0,
-      "compromisoAnual": 1603444.0,
-      "atencionCompromiso": 1501396.0,
-      "devengado": 1477355.0,
-      "girado": 1456992.0,
-      "avancePorcentaje": 70.4
+      "compromisoAnual": 1614989.0,
+      "atencionCompromiso": 1515318.0,
+      "devengado": 1485119.0,
+      "girado": 1469633.0,
+      "avancePorcentaje": 70.8
     },
     {
       "id": "rubro-08",
@@ -67,7 +67,7 @@
       "compromisoAnual": 422733.0,
       "atencionCompromiso": 418273.0,
       "devengado": 418273.0,
-      "girado": 416594.0,
+      "girado": 417894.0,
       "avancePorcentaje": 91.7
     },
     {
@@ -78,11 +78,11 @@
       "pia": 374972.0,
       "pim": 2659218.0,
       "certificacion": 2399962.0,
-      "compromisoAnual": 2366431.0,
-      "atencionCompromiso": 2290926.0,
-      "devengado": 2266126.0,
-      "girado": 2226056.0,
-      "avancePorcentaje": 85.2
+      "compromisoAnual": 2389962.0,
+      "atencionCompromiso": 2294726.0,
+      "devengado": 2270926.0,
+      "girado": 2270926.0,
+      "avancePorcentaje": 85.4
     }
   ],
   "genericas": [
@@ -96,7 +96,7 @@
       "certificacion": 1156915.0,
       "compromisoAnual": 1054819.0,
       "devengado": 955986.0,
-      "girado": 944182.0,
+      "girado": 948082.0,
       "avancePorcentaje": 79.8
     },
     {
@@ -120,10 +120,10 @@
       "pia": 600844.0,
       "pim": 1146093.0,
       "certificacion": 1050700.0,
-      "compromisoAnual": 1033900.0,
-      "devengado": 997794.0,
-      "girado": 991651.0,
-      "avancePorcentaje": 87.1
+      "compromisoAnual": 1028977.0,
+      "devengado": 1006047.0,
+      "girado": 1001997.0,
+      "avancePorcentaje": 87.8
     },
     {
       "codigo": "2.4",
@@ -134,9 +134,9 @@
       "pim": 33000.0,
       "certificacion": 25860.0,
       "compromisoAnual": 25860.0,
-      "devengado": 21550.0,
-      "girado": 17055.0,
-      "avancePorcentaje": 65.3
+      "devengado": 25860.0,
+      "girado": 21550.0,
+      "avancePorcentaje": 78.4
     },
     {
       "codigo": "2.5",
@@ -159,9 +159,9 @@
       "pia": 3977602.0,
       "pim": 8017842.0,
       "certificacion": 7495502.0,
-      "compromisoAnual": 7427328.0,
+      "compromisoAnual": 7467326.0,
       "devengado": 7164247.0,
-      "girado": 7124178.0,
+      "girado": 7178393.0,
       "avancePorcentaje": 89.4
     }
   ],
@@ -235,11 +235,11 @@
     {
       "mes": "Dic",
       "programado": 917766.0,
-      "ejecutado": 1156940.0,
-      "acumulado": 9379243.0
+      "ejecutado": 1174661.0,
+      "acumulado": 9396964.0
     }
   ],
-  "fechaActualizacion": "17 de diciembre de 2026 - 6:07 PM",
-  "fechaCorte": "17 de diciembre de 2026",
-  "ultimaActualizacion": "Sincronizado en vivo con MEF Consulta Amigable (17 de diciembre de 2026 - 6:07 PM)"
+  "fechaActualizacion": "18 de diciembre de 2026 - 5:55 PM",
+  "fechaCorte": "18 de diciembre de 2026",
+  "ultimaActualizacion": "Sincronizado en vivo con MEF Consulta Amigable (18 de diciembre de 2026 - 5:55 PM)"
 }
