@@ -5,12 +5,12 @@
   "ano": 2026,
   "totales": {
     "pia": 5865907.0,
-    "pim": 10585660.0,
+    "pim": 10620660.0,
     "certificacion": 10112802.0,
-    "compromisoAnual": 9755116.0,
-    "atencionCompromiso": 9412965.0,
-    "devengado": 9330274.0,
-    "girado": 9321466.0,
+    "compromisoAnual": 9960808.0,
+    "atencionCompromiso": 9618657.0,
+    "devengado": 9354230.0,
+    "girado": 9334158.0,
     "avancePorcentaje": 88.1
   },
   "rubros": [
@@ -36,11 +36,11 @@
       "pia": 1558449.0,
       "pim": 2098021.0,
       "certificacion": 1736257.0,
-      "compromisoAnual": 1614989.0,
-      "atencionCompromiso": 1515721.0,
-      "devengado": 1485119.0,
+      "compromisoAnual": 1622239.0,
+      "atencionCompromiso": 1522971.0,
+      "devengado": 1496383.0,
       "girado": 1477397.0,
-      "avancePorcentaje": 70.8
+      "avancePorcentaje": 71.3
     },
     {
       "id": "rubro-08",
@@ -50,8 +50,8 @@
       "pia": 70000.0,
       "pim": 302741.0,
       "certificacion": 291388.0,
-      "compromisoAnual": 290038.0,
-      "atencionCompromiso": 288738.0,
+      "compromisoAnual": 290788.0,
+      "atencionCompromiso": 289488.0,
       "devengado": 288738.0,
       "girado": 288431.0,
       "avancePorcentaje": 95.4
@@ -62,13 +62,13 @@
       "rubro": "RECURSOS DIRECTAMENTE RECAUDADOS",
       "fuenteFinanciamiento": "Recursos Directamente Recaudados",
       "pia": 120000.0,
-      "pim": 456373.0,
+      "pim": 491373.0,
       "certificacion": 431933.0,
-      "compromisoAnual": 410041.0,
-      "atencionCompromiso": 405581.0,
-      "devengado": 405581.0,
-      "girado": 405202.0,
-      "avancePorcentaje": 88.9
+      "compromisoAnual": 422733.0,
+      "atencionCompromiso": 418273.0,
+      "devengado": 418273.0,
+      "girado": 417894.0,
+      "avancePorcentaje": 85.1
     },
     {
       "id": "rubro-18",
@@ -78,8 +78,8 @@
       "pia": 374972.0,
       "pim": 2659218.0,
       "certificacion": 2584962.0,
-      "compromisoAnual": 2389962.0,
-      "atencionCompromiso": 2323015.0,
+      "compromisoAnual": 2574962.0,
+      "atencionCompromiso": 2508015.0,
       "devengado": 2270926.0,
       "girado": 2270926.0,
       "avancePorcentaje": 85.4
@@ -120,7 +120,7 @@
       "pia": 600844.0,
       "pim": 1146093.0,
       "certificacion": 1058700.0,
-      "compromisoAnual": 1028977.0,
+      "compromisoAnual": 1036977.0,
       "devengado": 1006047.0,
       "girado": 1005450.0,
       "avancePorcentaje": 87.8
@@ -157,12 +157,12 @@
       "nombre": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
       "categoria": "Gasto de Capital",
       "pia": 3977602.0,
-      "pim": 8017842.0,
+      "pim": 8052842.0,
       "certificacion": 7680502.0,
-      "compromisoAnual": 7454634.0,
-      "devengado": 7151555.0,
-      "girado": 7151555.0,
-      "avancePorcentaje": 89.2
+      "compromisoAnual": 7652326.0,
+      "devengado": 7175511.0,
+      "girado": 7164247.0,
+      "avancePorcentaje": 89.1
     }
   ],
   "mensual": [
@@ -235,11 +235,11 @@
     {
       "mes": "Dic",
       "programado": 1110766.0,
-      "ejecutado": 1203476.0,
-      "acumulado": 9412964.0
+      "ejecutado": 1409168.0,
+      "acumulado": 9618656.0
     }
   ],
-  "fechaActualizacion": "21 de diciembre de 2026 - 9:20 PM",
-  "fechaCorte": "21 de diciembre de 2026",
-  "ultimaActualizacion": "Sincronizado en vivo con MEF Consulta Amigable (21 de diciembre de 2026 - 9:20 PM)"
+  "fechaActualizacion": "22 de diciembre de 2026 - 7:42 PM",
+  "fechaCorte": "22 de diciembre de 2026",
+  "ultimaActualizacion": "Sincronizado en vivo con MEF Consulta Amigable (22 de diciembre de 2026 - 7:42 PM)"
 }
