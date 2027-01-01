@@ -2,16 +2,16 @@
   "entidad": "MUNICIPALIDAD DISTRITAL DE CARHUAMAYO",
   "ubigeo": "120502",
   "codigoSiaf": "301087",
-  "ano": 2026,
+  "ano": 2027,
   "totales": {
     "pia": 5865907.0,
-    "pim": 10620660.0,
+    "pim": 10579796.0,
     "certificacion": 10149185.0,
-    "compromisoAnual": 10088209.0,
-    "atencionCompromiso": 9959728.0,
-    "devengado": 9948392.0,
-    "girado": 9872307.0,
-    "avancePorcentaje": 93.7
+    "compromisoAnual": 10052176.0,
+    "atencionCompromiso": 10003342.0,
+    "devengado": 9997466.0,
+    "girado": 9928893.0,
+    "avancePorcentaje": 94.5
   },
   "rubros": [
     {
@@ -34,13 +34,13 @@
       "rubro": "FONDO DE COMPENSACION MUNICIPAL",
       "fuenteFinanciamiento": "Recursos Determinados",
       "pia": 1558449.0,
-      "pim": 2098021.0,
+      "pim": 2057157.0,
       "certificacion": 1737640.0,
-      "compromisoAnual": 1706640.0,
+      "compromisoAnual": 1670607.0,
       "atencionCompromiso": 1668355.0,
-      "devengado": 1657020.0,
-      "girado": 1613082.0,
-      "avancePorcentaje": 79.0
+      "devengado": 1662480.0,
+      "girado": 1644668.0,
+      "avancePorcentaje": 80.8
     },
     {
       "id": "rubro-08",
@@ -79,10 +79,10 @@
       "pim": 2659218.0,
       "certificacion": 2584962.0,
       "compromisoAnual": 2582962.0,
-      "atencionCompromiso": 2516015.0,
-      "devengado": 2516015.0,
-      "girado": 2491015.0,
-      "avancePorcentaje": 94.6
+      "atencionCompromiso": 2559629.0,
+      "devengado": 2559629.0,
+      "girado": 2516015.0,
+      "avancePorcentaje": 96.3
     }
   ],
   "genericas": [
@@ -94,9 +94,9 @@
       "pia": 1054605.0,
       "pim": 1197845.0,
       "certificacion": 1158298.0,
-      "compromisoAnual": 1135320.0,
+      "compromisoAnual": 1099287.0,
       "devengado": 1095240.0,
-      "girado": 1051120.0,
+      "girado": 1077567.0,
       "avancePorcentaje": 91.4
     },
     {
@@ -121,9 +121,9 @@
       "pim": 1146093.0,
       "certificacion": 1058700.0,
       "compromisoAnual": 1040877.0,
-      "devengado": 1031337.0,
-      "girado": 1030740.0,
-      "avancePorcentaje": 90.0
+      "devengado": 1036797.0,
+      "girado": 1035880.0,
+      "avancePorcentaje": 90.5
     },
     {
       "codigo": "2.4",
@@ -157,12 +157,12 @@
       "nombre": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
       "categoria": "Gasto de Capital",
       "pia": 3977602.0,
-      "pim": 8052842.0,
+      "pim": 8011978.0,
       "certificacion": 7715502.0,
       "compromisoAnual": 7695326.0,
-      "devengado": 7605129.0,
-      "girado": 7574067.0,
-      "avancePorcentaje": 94.4
+      "devengado": 7648743.0,
+      "girado": 7599067.0,
+      "avancePorcentaje": 95.5
     }
   ],
   "mensual": [
@@ -235,11 +235,11 @@
     {
       "mes": "Dic",
       "programado": 1147149.0,
-      "ejecutado": 1750238.0,
-      "acumulado": 9959726.0
+      "ejecutado": 1793852.0,
+      "acumulado": 10003340.0
     }
   ],
-  "fechaActualizacion": "31 de diciembre de 2026 - 8:17 PM",
-  "fechaCorte": "31 de diciembre de 2026",
-  "ultimaActualizacion": "Sincronizado en vivo con MEF Consulta Amigable (31 de diciembre de 2026 - 8:17 PM)"
+  "fechaActualizacion": "1 de enero de 2027 - 8:35 PM",
+  "fechaCorte": "1 de enero de 2027",
+  "ultimaActualizacion": "Sincronizado en vivo con MEF Consulta Amigable (1 de enero de 2027 - 8:35 PM)"
 }
