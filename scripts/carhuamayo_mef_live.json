@@ -4,14 +4,14 @@
   "codigoSiaf": "301087",
   "ano": 2027,
   "totales": {
-    "pia": 5865907.0,
-    "pim": 10579796.0,
-    "certificacion": 10149185.0,
-    "compromisoAnual": 10052176.0,
-    "atencionCompromiso": 10003342.0,
-    "devengado": 9997466.0,
-    "girado": 9928893.0,
-    "avancePorcentaje": 94.5
+    "pia": 5626840.0,
+    "pim": 5626840.0,
+    "certificacion": 0.0,
+    "compromisoAnual": 0.0,
+    "atencionCompromiso": 0.0,
+    "devengado": 0.0,
+    "girado": 0.0,
+    "avancePorcentaje": 0.0
   },
   "rubros": [
     {
@@ -19,70 +19,70 @@
       "codigoRubro": "00",
       "rubro": "RECURSOS ORDINARIOS",
       "fuenteFinanciamiento": "Recursos Ordinarios",
-      "pia": 3742486.0,
-      "pim": 5069307.0,
-      "certificacion": 5068263.0,
-      "compromisoAnual": 5050087.0,
-      "atencionCompromiso": 5026837.0,
-      "devengado": 5026837.0,
-      "girado": 5020375.0,
-      "avancePorcentaje": 99.2
+      "pia": 189856.0,
+      "pim": 189856.0,
+      "certificacion": 0.0,
+      "compromisoAnual": 0.0,
+      "atencionCompromiso": 0.0,
+      "devengado": 0.0,
+      "girado": 0.0,
+      "avancePorcentaje": 0.0
     },
     {
       "id": "rubro-07",
       "codigoRubro": "07",
       "rubro": "FONDO DE COMPENSACION MUNICIPAL",
       "fuenteFinanciamiento": "Recursos Determinados",
-      "pia": 1558449.0,
-      "pim": 2057157.0,
-      "certificacion": 1737640.0,
-      "compromisoAnual": 1670607.0,
-      "atencionCompromiso": 1668355.0,
-      "devengado": 1662480.0,
-      "girado": 1644668.0,
-      "avancePorcentaje": 80.8
+      "pia": 2797054.0,
+      "pim": 2797054.0,
+      "certificacion": 0.0,
+      "compromisoAnual": 0.0,
+      "atencionCompromiso": 0.0,
+      "devengado": 0.0,
+      "girado": 0.0,
+      "avancePorcentaje": 0.0
     },
     {
       "id": "rubro-08",
       "codigoRubro": "08",
       "rubro": "IMPUESTOS MUNICIPALES",
       "fuenteFinanciamiento": "Recursos Determinados",
-      "pia": 70000.0,
-      "pim": 302741.0,
-      "certificacion": 291388.0,
-      "compromisoAnual": 290788.0,
-      "atencionCompromiso": 290788.0,
-      "devengado": 290788.0,
-      "girado": 290481.0,
-      "avancePorcentaje": 96.1
+      "pia": 147941.0,
+      "pim": 147941.0,
+      "certificacion": 0.0,
+      "compromisoAnual": 0.0,
+      "atencionCompromiso": 0.0,
+      "devengado": 0.0,
+      "girado": 0.0,
+      "avancePorcentaje": 0.0
     },
     {
       "id": "rubro-09",
       "codigoRubro": "09",
       "rubro": "RECURSOS DIRECTAMENTE RECAUDADOS",
       "fuenteFinanciamiento": "Recursos Directamente Recaudados",
-      "pia": 120000.0,
-      "pim": 491373.0,
-      "certificacion": 466933.0,
-      "compromisoAnual": 457733.0,
-      "atencionCompromiso": 457733.0,
-      "devengado": 457733.0,
-      "girado": 457354.0,
-      "avancePorcentaje": 93.2
+      "pia": 1099681.0,
+      "pim": 1099681.0,
+      "certificacion": 0.0,
+      "compromisoAnual": 0.0,
+      "atencionCompromiso": 0.0,
+      "devengado": 0.0,
+      "girado": 0.0,
+      "avancePorcentaje": 0.0
     },
     {
       "id": "rubro-18",
       "codigoRubro": "18",
       "rubro": "CANON Y SOBRECANON, REGALIAS, RENTA DE ADUANAS Y PARTICIPACIONES",
       "fuenteFinanciamiento": "Recursos Determinados",
-      "pia": 374972.0,
-      "pim": 2659218.0,
-      "certificacion": 2584962.0,
-      "compromisoAnual": 2582962.0,
-      "atencionCompromiso": 2559629.0,
-      "devengado": 2559629.0,
-      "girado": 2516015.0,
-      "avancePorcentaje": 96.3
+      "pia": 1392308.0,
+      "pim": 1392308.0,
+      "certificacion": 0.0,
+      "compromisoAnual": 0.0,
+      "atencionCompromiso": 0.0,
+      "devengado": 0.0,
+      "girado": 0.0,
+      "avancePorcentaje": 0.0
     }
   ],
   "genericas": [
@@ -91,13 +91,13 @@
       "codigoOriginal": "5-21",
       "nombre": "PERSONAL Y OBLIGACIONES SOCIALES",
       "categoria": "Gasto Corriente",
-      "pia": 1054605.0,
-      "pim": 1197845.0,
-      "certificacion": 1158298.0,
-      "compromisoAnual": 1099287.0,
-      "devengado": 1095240.0,
-      "girado": 1077567.0,
-      "avancePorcentaje": 91.4
+      "pia": 1207519.0,
+      "pim": 1207519.0,
+      "certificacion": 0.0,
+      "compromisoAnual": 0.0,
+      "devengado": 0.0,
+      "girado": 0.0,
+      "avancePorcentaje": 0.0
     },
     {
       "codigo": "2.2",
@@ -106,140 +106,140 @@
       "categoria": "Gasto Corriente",
       "pia": 189856.0,
       "pim": 189856.0,
-      "certificacion": 189812.0,
-      "compromisoAnual": 189812.0,
-      "devengado": 189812.0,
-      "girado": 189812.0,
-      "avancePorcentaje": 100.0
+      "certificacion": 0.0,
+      "compromisoAnual": 0.0,
+      "devengado": 0.0,
+      "girado": 0.0,
+      "avancePorcentaje": 0.0
     },
     {
       "codigo": "2.3",
       "codigoOriginal": "5-23",
       "nombre": "BIENES Y SERVICIOS",
       "categoria": "Gasto Corriente",
-      "pia": 600844.0,
-      "pim": 1146093.0,
-      "certificacion": 1058700.0,
-      "compromisoAnual": 1040877.0,
-      "devengado": 1036797.0,
-      "girado": 1035880.0,
-      "avancePorcentaje": 90.5
+      "pia": 1817301.0,
+      "pim": 1817301.0,
+      "certificacion": 0.0,
+      "compromisoAnual": 0.0,
+      "devengado": 0.0,
+      "girado": 0.0,
+      "avancePorcentaje": 0.0
     },
     {
       "codigo": "2.4",
       "codigoOriginal": "5-24",
       "nombre": "DONACIONES Y TRANSFERENCIAS",
       "categoria": "Gasto Corriente",
-      "pia": 43000.0,
-      "pim": 33000.0,
-      "certificacion": 25860.0,
-      "compromisoAnual": 25860.0,
-      "devengado": 25860.0,
-      "girado": 25860.0,
-      "avancePorcentaje": 78.4
+      "pia": 75000.0,
+      "pim": 75000.0,
+      "certificacion": 0.0,
+      "compromisoAnual": 0.0,
+      "devengado": 0.0,
+      "girado": 0.0,
+      "avancePorcentaje": 0.0
     },
     {
       "codigo": "2.5",
       "codigoOriginal": "5-25",
       "nombre": "OTROS GASTOS",
       "categoria": "Gasto Corriente",
-      "pia": 0.0,
-      "pim": 1024.0,
-      "certificacion": 1014.0,
-      "compromisoAnual": 1014.0,
-      "devengado": 1014.0,
-      "girado": 707.0,
-      "avancePorcentaje": 99.0
+      "pia": 717.0,
+      "pim": 717.0,
+      "certificacion": 0.0,
+      "compromisoAnual": 0.0,
+      "devengado": 0.0,
+      "girado": 0.0,
+      "avancePorcentaje": 0.0
     },
     {
       "codigo": "2.6",
       "codigoOriginal": "6-26",
       "nombre": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
       "categoria": "Gasto de Capital",
-      "pia": 3977602.0,
-      "pim": 8011978.0,
-      "certificacion": 7715502.0,
-      "compromisoAnual": 7695326.0,
-      "devengado": 7648743.0,
-      "girado": 7599067.0,
-      "avancePorcentaje": 95.5
+      "pia": 2336447.0,
+      "pim": 2336447.0,
+      "certificacion": 0.0,
+      "compromisoAnual": 0.0,
+      "devengado": 0.0,
+      "girado": 0.0,
+      "avancePorcentaje": 0.0
     }
   ],
   "mensual": [
     {
       "mes": "Ene",
-      "programado": 4502358.0,
-      "ejecutado": 525348.0,
-      "acumulado": 525348.0
+      "programado": 0.0,
+      "ejecutado": 0.0,
+      "acumulado": 0.0
     },
     {
       "mes": "Feb",
-      "programado": 277999.0,
-      "ejecutado": 932634.0,
-      "acumulado": 1457982.0
+      "programado": 0.0,
+      "ejecutado": 0.0,
+      "acumulado": 0.0
     },
     {
       "mes": "Mar",
-      "programado": 1895935.0,
-      "ejecutado": 1565807.0,
-      "acumulado": 3023789.0
+      "programado": 0.0,
+      "ejecutado": 0.0,
+      "acumulado": 0.0
     },
     {
       "mes": "Abr",
-      "programado": 40761.0,
-      "ejecutado": 1060594.0,
-      "acumulado": 4084383.0
+      "programado": 0.0,
+      "ejecutado": 0.0,
+      "acumulado": 0.0
     },
     {
       "mes": "May",
-      "programado": 136002.0,
-      "ejecutado": 307764.0,
-      "acumulado": 4392147.0
+      "programado": 0.0,
+      "ejecutado": 0.0,
+      "acumulado": 0.0
     },
     {
       "mes": "Jun",
-      "programado": 242594.0,
-      "ejecutado": 1315261.0,
-      "acumulado": 5707408.0
+      "programado": 0.0,
+      "ejecutado": 0.0,
+      "acumulado": 0.0
     },
     {
       "mes": "Jul",
-      "programado": 127903.0,
-      "ejecutado": 363530.0,
-      "acumulado": 6070938.0
+      "programado": 0.0,
+      "ejecutado": 0.0,
+      "acumulado": 0.0
     },
     {
       "mes": "Ago",
-      "programado": 1372613.0,
-      "ejecutado": 1222037.0,
-      "acumulado": 7292975.0
+      "programado": 0.0,
+      "ejecutado": 0.0,
+      "acumulado": 0.0
     },
     {
       "mes": "Sep",
-      "programado": 262352.0,
-      "ejecutado": 400997.0,
-      "acumulado": 7693972.0
+      "programado": 0.0,
+      "ejecutado": 0.0,
+      "acumulado": 0.0
     },
     {
       "mes": "Oct",
-      "programado": 88287.0,
-      "ejecutado": 276757.0,
-      "acumulado": 7970729.0
+      "programado": 0.0,
+      "ejecutado": 0.0,
+      "acumulado": 0.0
     },
     {
       "mes": "Nov",
-      "programado": 55230.0,
-      "ejecutado": 238759.0,
-      "acumulado": 8209488.0
+      "programado": 0.0,
+      "ejecutado": 0.0,
+      "acumulado": 0.0
     },
     {
       "mes": "Dic",
-      "programado": 1147149.0,
-      "ejecutado": 1793852.0,
-      "acumulado": 10003340.0
+      "programado": 0.0,
+      "ejecutado": 0.0,
+      "acumulado": 0.0
     }
   ],
-  "fechaActualizacion": "1 de enero de 2027 - 8:35 PM",
-  "fechaCorte": "1 de enero de 2027",
-  "ultimaActualizacion": "Sincronizado en vivo con MEF Consulta Amigable (1 de enero de 2027 - 8:35 PM)"
+  "fechaActualizacion": "2 de enero de 2027 - 6:46 PM",
+  "fechaCorte": "2 de enero de 2027",
+  "ultimaActualizacion": "Sincronizado en vivo con MEF Consulta Amigable (2 de enero de 2027 - 6:46 PM)"
 }
